@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ROBODINE | The Future of Smart Dining</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                ROBO<span>DINE.</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home" class="active">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#reservation">Book Table</a></li>
+
+                <li><a href="#bookingHistory">My Bookings</a></li>
+
+                <li><a href="#checkout">Checkout</a></li>
+
+                <li><a href="#orderHistory">My Orders</a></li>
+
+                <li><a href="#tracking">Track Order</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="cart-btn" id="cartBtn">
+                    Cart <span id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    &#9776;
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-tag">
+                    <span class="status-dot"></span>
+                    THE FUTURE OF SMART DINING
+                </div>
+
+                <h1>
+                    Beyond Ordinary Dining.
+                    <br>
+                    <span>Experience the Future.</span>
+                </h1>
+
+                <p>
+                    Reserve your favourite table,
+                    discover extraordinary flavours
+                    and experience a new generation
+                    of smart dining.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#reservation" class="primary-btn">
+                        Book a Table
+                    </a>
+
+                    <a href="#menu" class="secondary-btn">
+                        Explore Menu
+                    </a>
+
+                </div>
+
+                <div class="hero-features">
+
+                    <div class="hero-feature">
+                        <h3>01</h3>
+                        <p>Smart Reservations</p>
+                    </div>
+
+                    <div class="hero-feature">
+                        <h3>02</h3>
+                        <p>Premium Food</p>
+                    </div>
+
+                    <div class="hero-feature">
+                        <h3>03</h3>
+                        <p>Robotic Service</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-image">
+
+                <img src="images/about-restaurant.jpg" alt="Futuristic RoboDine restaurant" loading="lazy">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-tag">
+                    ABOUT ROBODINE
+                </span>
+
+                <h2>
+                    Where Technology
+                    <span>Meets Taste.</span>
+                </h2>
+
+                <p>
+                    RoboDine introduces a modern dining
+                    experience by combining delicious food,
+                    smart table reservations and simulated
+                    robotic food delivery.
+                </p>
+
+                <p>
+                    Our interactive website allows customers
+                    to reserve tables, explore food menus,
+                    place demo orders and track their meals
+                    through a virtual delivery system.
+                </p>
+
+                <a href="#reservation" class="primary-btn">
+                    Discover RoboDine
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SERVICES ================= -->
+
+        <section class="services-section">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    WHY CHOOSE US
+                </span>
+
+                <h2>
+                    The Smart Dining
+                    <span>Experience</span>
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+
+                    <div class="service-icon">01</div>
+
+                    <h3>Smart Table Booking</h3>
+
+                    <p>
+                        Select your preferred table
+                        through an interactive restaurant layout.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">02</div>
+
+                    <h3>Digital Food Menu</h3>
+
+                    <p>
+                        Explore delicious dishes and
+                        customize your food orders.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">03</div>
+
+                    <h3>Virtual Robot Delivery</h3>
+
+                    <p>
+                        Experience futuristic food delivery
+                        through an animated robot simulation.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">04</div>
+
+                    <h3>Smart Billing</h3>
+
+                    <p>
+                        Enjoy automatic bill calculations
+                        and digital order summaries.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOD MENU ================= -->
+
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    DISCOVER OUR FOOD
+                </span>
+
+                <h2>
+                    Explore Our <span>Menu</span>
+                </h2>
+
+                <p>
+                    Extraordinary flavours for every taste.
+                </p>
+
+            </div>
+
+            <!-- ========== MENU SEARCH & FILTERS ========== -->
+
+            <div class="menu-controls">
+
+                <div class="search-box">
+
+                    <input type="search" id="foodSearch" placeholder="Search your favourite food..."
+                        aria-label="Search food">
+
+                </div>
+
+                <div class="category-filters" id="categoryFilters">
+
+                    <button class="filter-btn active" data-category="All" aria-pressed="true">
+                        All Items
+                    </button>
+
+                    <button class="filter-btn" data-category="Pizza">
+                        Pizza
+                    </button>
+
+                    <button class="filter-btn" data-category="Burgers">
+                        Burgers
+                    </button>
+
+                    <button class="filter-btn" data-category="Starters">
+                        Starters
+                    </button>
+
+                    <button class="filter-btn" data-category="Main Course">
+                        Main Course
+                    </button>
+
+                    <button class="filter-btn" data-category="Beverages">
+                        Beverages
+                    </button>
+
+                    <button class="filter-btn" data-category="Desserts">
+                        Desserts
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="menu-info">
+
+                <p id="foodResultCount"></p>
+
+                <p id="cartMessage" role="status"></p>
+
+            </div>
+
+
+            <div class="food-grid" id="foodGrid">
+                <!-- Food items will be added using JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- ================= TABLE RESERVATION ================= -->
+
+        <section class="reservation-section" id="reservation">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    RESERVE YOUR EXPERIENCE
+                </span>
+
+                <h2>
+                    Choose Your <span>Perfect Table</span>
+                </h2>
+
+                <p>
+                    Select your preferred seating location.
+                </p>
+
+            </div>
+
+
+            <!-- ========== INTERACTIVE RESTAURANT LAYOUT ========== -->
+
+            <div class="booking-container">
+
+                <!-- ========== CUSTOMER RESERVATION FORM ========== -->
+
+                <form class="reservation-form" id="reservationForm">
+
+                    <div class="reservation-form-heading">
+
+                        <span class="section-tag">
+                            SMART RESERVATION
+                        </span>
+
+                        <h3>Reservation Details</h3>
+
+                        <p>Enter your details to book a table.</p>
+
+                    </div>
+
+                    <div class="reservation-form-grid">
+
+                        <div class="reservation-field">
+
+                            <label for="customerName">Full Name</label>
+
+                            <input type="text" id="customerName" placeholder="Enter your full name" maxlength="80"
+                                required>
+
+                        </div>
+
+                        <div class="reservation-field">
+
+                            <label for="customerPhone">Mobile Number</label>
+
+                            <input type="tel" id="customerPhone" placeholder="Enter 10-digit mobile number"
+                                pattern="[0-9]{10}" maxlength="10" inputmode="numeric" required>
+
+                        </div>
+
+                        <div class="reservation-field">
+
+                            <label for="bookingDate">Booking Date</label>
+
+                            <input type="date" id="bookingDate" required>
+
+                        </div>
+
+                        <div class="reservation-field">
+
+                            <label for="bookingTime">Arrival Time</label>
+
+                            <select id="bookingTime" required>
+
+                                <option value="">Select arrival time</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="reservation-field">
+
+                            <label for="guestCount">Number of Guests</label>
+
+                            <select id="guestCount" required>
+
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="reservation-field">
+
+                            <label for="occasion">Special Occasion</label>
+
+                            <select id="occasion">
+
+                                <option value="Regular Dining">
+                                    Regular Dining
+                                </option>
+
+                                <option value="Birthday">
+                                    Birthday
+                                </option>
+
+                                <option value="Anniversary">
+                                    Anniversary
+                                </option>
+
+                                <option value="Family Dinner">
+                                    Family Dinner
+                                </option>
+
+                                <option value="Business Meeting">
+                                    Business Meeting
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="reservation-field">
+
+                        <label for="specialRequest">
+                            Special Requests (Optional)
+                        </label>
+
+                        <textarea id="specialRequest" rows="3" maxlength="300"
+                            placeholder="Any special requirements or requests..."></textarea>
+
+                    </div>
+
+                </form>
+
+
+                <div class="table-legend">
+
+                    <div class="legend-item">
+                        <span class="legend-dot available"></span>
+                        Available
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="legend-dot booked"></span>
+                        Booked
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="legend-dot selected"></span>
+                        Selected
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="legend-dot unavailable"></span>
+                        Insufficient Capacity
+                    </div>
+
+                </div>
+
+
+                <div class="restaurant-layout" id="restaurantLayout">
+
+                    <div class="window-area">
+
+                        PANORAMIC WINDOW — CITY VIEW
+
+                    </div>
+
+
+                    <div class="tables-grid" id="tablesGrid">
+
+                        <!-- Tables generated using JavaScript -->
+
+                    </div>
+
+
+                    <div class="robot-lane">
+
+                        <span>◀</span>
+
+                        ROBOT SERVICE LANE
+
+                        <span>▶</span>
+
+                    </div>
+
+
+                    <div class="restaurant-bottom">
+
+                        <div class="restaurant-area">
+
+                            <span>🚪</span>
+
+                            <h4>ENTRANCE</h4>
+
+                        </div>
+
+                        <div class="restaurant-area">
+
+                            <span>👨‍🍳</span>
+
+                            <h4>SMART KITCHEN</h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ========== SELECTED TABLE DETAILS ========== -->
+
+                <div class="selected-table-panel" id="selectedTablePanel">
+
+                    <span class="section-tag">
+
+                        YOUR SELECTED TABLE
+
+                    </span>
+
+                    <h3 id="selectedTableName">
+
+                        No Table Selected
+
+                    </h3>
+
+                    <div class="table-details">
+
+                        <div class="table-detail">
+
+                            <p>Seating Capacity</p>
+
+                            <h4 id="selectedTableCapacity">—</h4>
+
+                        </div>
+
+                        <div class="table-detail">
+
+                            <p>Seating Type</p>
+
+                            <h4 id="selectedTableType">—</h4>
+
+                        </div>
+
+                        <div class="table-detail">
+
+                            <p>Status</p>
+
+                            <h4 id="selectedTableStatus">—</h4>
+
+                        </div>
+
+                    </div>
+
+                    <p id="tableSelectionMessage" role="status">
+
+                        Please select an available table.
+
+                    </p>
+
+
+                    <button type="submit" form="reservationForm" class="confirm-reservation-btn"
+                        id="confirmReservationBtn" disabled>
+
+                        Confirm Reservation &rarr;
+
+                    </button>
+
+                    <p id="reservationMessage" role="status"></p>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <!-- =====================================
+     ROBODINE - BOOKING HISTORY
+     ===================================== -->
+
+        <section class="booking-history-section" id="bookingHistory">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    YOUR RESERVATIONS
+                </span>
+
+                <h2>
+                    Booking <span>History</span>
+                </h2>
+
+                <p>
+                    View your confirmed restaurant reservations.
+                </p>
+
+            </div>
+
+
+            <!-- Booking Statistics -->
+
+            <div class="booking-stats">
+
+                <div class="booking-stat-card">
+
+                    <p>Total Reservations</p>
+
+                    <h3 id="totalReservations">0</h3>
+
+                </div>
+
+                <div class="booking-stat-card">
+
+                    <p>Reserved Guests</p>
+
+                    <h3 id="totalReservedGuests">0</h3>
+
+                </div>
+
+            </div>
+
+
+            <!-- Saved Reservation Cards -->
+
+            <div class="booking-history-grid" id="bookingHistoryGrid">
+
+                <!-- Generated using JavaScript -->
+
+            </div>
+
+
+            <!-- ========== ALL BOOKED TABLES ========== -->
+
+            <div class="booked-overview">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+                        RESERVATION OVERVIEW
+                    </span>
+
+                    <h2>All Booked <span>Tables</span></h2>
+
+                    <p>
+                        Upcoming reservations across all dates
+                        and time slots.
+                    </p>
+
+                </div>
+
+                <div class="booked-overview-grid" id="bookedOverviewGrid">
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <!-- =====================================
+     ROBODINE - SMART CHECKOUT
+     ===================================== -->
+
+        <section class="checkout-section" id="checkout">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    COMPLETE YOUR EXPERIENCE
+                </span>
+
+                <h2>Smart <span>Checkout</span></h2>
+
+                <p>Connect your reservation with your food order.</p>
+
+            </div>
+
+            <div class="checkout-layout">
+
+                <!-- Reservation Details -->
+
+                <div class="checkout-card">
+
+                    <h3>Reservation Details</h3>
+
+                    <div class="reservation-field">
+
+                        <label for="checkoutBooking">
+                            Select Your Reservation
+                        </label>
+
+                        <select id="checkoutBooking">
+
+                            <option value="">
+                                Select a reservation
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <p id="checkoutBookingDetails"></p>
+
+                    <a href="#reservation" class="secondary-btn">
+                        Book a New Table
+                    </a>
+
+                </div>
+
+                <!-- Food Order Summary -->
+
+                <div class="checkout-card">
+
+                    <h3>Order Summary</h3>
+
+                    <div id="checkoutFoodItems"></div>
+
+                    <div class="checkout-total">
+
+                        <span>Total Amount</span>
+
+                        <strong id="checkoutAmount">
+                            ₹0.00
+                        </strong>
+
+                    </div>
+
+                    <button type="button" class="confirm-reservation-btn" id="confirmOrderBtn" disabled>
+
+                        Confirm Food Order &rarr;
+
+                    </button>
+
+                    <p id="checkoutMessage" role="status"></p>
+
+                </div>
+
+            </div>
+
+            <!-- Digital Order Ticket -->
+
+            <div class="digital-order-ticket" id="digitalOrderTicket" hidden>
+
+                <span class="section-tag">
+                    DIGITAL ORDER TICKET
+                </span>
+
+                <h2 id="orderTicketHeading">✓ Order Confirmed</h2>
+
+                <div id="digitalTicketDetails"></div>
+
+                <!-- ========== SMART PAYMENT ========== -->
+
+                <div class="payment-panel" id="paymentPanel">
+
+                    <h3>Complete Your Payment</h3>
+
+                    <div class="payment-amount">
+
+                        <p>Total Payable Amount</p>
+
+                        <h2 id="paymentAmount">₹0.00</h2>
+
+                        <span id="paymentStatus">PAYMENT PENDING</span>
+
+                    </div>
+
+                    <div class="reservation-field">
+
+                        <label for="paymentMethod">
+                            Select Payment Method
+                        </label>
+
+                        <select id="paymentMethod">
+
+                            <option value="">
+                                Select payment method
+                            </option>
+
+                            <option value="Cash">
+                                Cash Payment
+                            </option>
+
+                            <option value="UPI">
+                                UPI Payment
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <button type="button" class="confirm-reservation-btn" id="confirmPaymentBtn">
+
+                        Simulate Payment &rarr;
+
+                    </button>
+
+                    <p id="paymentMessage" role="status"></p>
+
+                    <p class="payment-note">
+                        Demo payment only. No real money will be deducted.
+                    </p>
+
+                </div>
+
+
+                <!-- ========== DIGITAL PAYMENT RECEIPT ========== -->
+
+                <div class="payment-receipt" id="paymentReceipt" hidden>
+
+                    <div class="receipt-heading">
+
+                        <h2>ROBODINE.</h2>
+
+                        <p>SMART DINING | DIGITAL RECEIPT</p>
+
+                        <h3>✓ Payment Successful</h3>
+
+                    </div>
+
+                    <div id="receiptDetails"></div>
+
+                    <p class="receipt-thankyou">
+
+                        Thank you for dining with ROBODINE!
+
+                    </p>
+
+                    <p class="payment-note">
+                        Demonstration receipt — not a tax invoice.
+                    </p>
+
+                    <button type="button" class="primary-btn receipt-print-btn" id="printReceiptBtn">
+
+                        Print Receipt
+
+                    </button>
+
+                </div>
+
+
+                <a href="#tracking" class="primary-btn">
+                    Track My Order &rarr;
+                </a>
+
+
+                <!-- =====================================
+     ROBODINE - CUSTOMER FEEDBACK
+     ===================================== -->
+
+                <div class="feedback-panel" id="feedbackPanel" hidden>
+
+                    <div class="feedback-heading">
+
+                        <span class="section-tag">
+                            YOUR EXPERIENCE MATTERS
+                        </span>
+
+                        <h2>Rate Your Experience</h2>
+
+                        <p>
+                            Help us improve your next dining experience.
+                        </p>
+
+                    </div>
+
+                    <form id="feedbackForm">
+
+                        <!-- Star ratings generated by JavaScript -->
+
+                        <div id="feedbackRatings"></div>
+
+                        <div class="reservation-field">
+
+                            <label for="customerReview">
+                                Share Your Experience (Optional)
+                            </label>
+
+                            <textarea id="customerReview" rows="4" maxlength="500"
+                                placeholder="Tell us about your dining experience..."></textarea>
+
+                        </div>
+
+                        <div class="overall-rating">
+
+                            <p>Overall Experience</p>
+
+                            <h3 id="overallRating">0.0 / 5</h3>
+
+                        </div>
+
+                        <button type="submit" class="confirm-reservation-btn" id="submitFeedbackBtn" disabled>
+
+                            Submit Feedback
+
+                        </button>
+
+                    </form>
+
+                    <p id="feedbackMessage" role="status"></p>
+
+                </div>
+
+
+                <!-- ========== CUSTOMER RATING SUMMARY ========== -->
+
+                <div class="rating-summary">
+
+                    <p>Overall Customer Experience</p>
+
+                    <h3 id="averageCustomerRating">—</h3>
+
+                    <div class="summary-stars">★★★★★</div>
+
+                    <p id="totalCustomerReviews">
+                        0 Customer Reviews
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+     ROBODINE - ORDER HISTORY
+     ===================================== -->
+
+        <section class="order-history-section" id="orderHistory">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    YOUR DINING JOURNEY
+                </span>
+
+                <h2>My <span>Orders</span></h2>
+
+                <p>
+                    Access your food orders, payments,
+                    receipts and customer feedback.
+                </p>
+
+            </div>
+
+            <div class="booking-stats">
+
+                <div class="booking-stat-card">
+                    <p>Total Orders</p>
+                    <h3 id="totalOrders">0</h3>
+                </div>
+
+                <div class="booking-stat-card">
+                    <p>Delivered Orders</p>
+                    <h3 id="totalDeliveredOrders">0</h3>
+                </div>
+
+            </div>
+
+            <div class="booking-history-grid" id="orderHistoryGrid">
+            </div>
+
+        </section>
+
+
+        <!-- ================= ORDER TRACKING ================= -->
+
+        <section class="tracking-section" id="tracking">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    SMART DELIVERY
+                </span>
+
+                <h2>
+                    Track Your <span>Order</span>
+                </h2>
+
+                <p>
+                    Experience our virtual robot delivery system.
+                </p>
+
+            </div>
+
+
+            <div class="robot-tracking" id="robotTracking">
+
+                <div class="tracking-controls">
+
+                    <div class="reservation-field">
+
+                        <label for="trackingOrder">
+                            Select Your Order
+                        </label>
+
+                        <select id="trackingOrder">
+                            <option value="">Select an order</option>
+                        </select>
+
+                    </div>
+
+                    <button type="button" class="primary-btn" id="startDeliveryBtn" disabled>
+
+                        Start Demo Delivery
+
+                    </button>
+
+                </div>
+
+                <div class="robot-status-panel">
+
+                    <div>
+                        <span class="section-tag">SMART DELIVERY ROBOT</span>
+                        <h3>ROBO-01</h3>
+                        <p id="robotStatus">Waiting for an order</p>
+                    </div>
+
+                    <div>
+                        <p>Destination</p>
+                        <h3 id="robotDestination">—</h3>
+                    </div>
+
+                </div>
+
+                <!-- Virtual Restaurant Map -->
+
+                <div class="delivery-map" id="deliveryMap"></div>
+
+                <!-- Delivery Progress -->
+
+                <div class="delivery-progress-panel">
+
+                    <div class="delivery-progress-heading">
+
+                        <h3>Delivery Progress</h3>
+
+                        <span id="deliveryPercentage">0%</span>
+
+                    </div>
+
+                    <div class="delivery-progress-track">
+
+                        <div id="deliveryProgressBar"></div>
+
+                    </div>
+
+                    <div class="delivery-steps">
+
+                        <div class="delivery-step">Order Confirmed</div>
+
+                        <div class="delivery-step">Preparing Food</div>
+
+                        <div class="delivery-step">Robot Delivering</div>
+
+                        <div class="delivery-step">Delivered</div>
+
+                    </div>
+
+                    <p id="deliveryMessage" role="status"></p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo">
+                ROBO<span>DINE.</span>
+            </a>
+
+            <p>
+                Smart Tables. Smart Orders. Smart Dining.
+            </p>
+
+            <p>
+                A Techno Expo demonstration project.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 RoboDine.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================
+     SMART SHOPPING CART
+     ===================================== -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" inert>
+
+        <!-- Cart Header -->
+
+        <div class="cart-header">
+
+            <div>
+
+                <span class="section-tag">
+                    YOUR SMART ORDER
+                </span>
+
+                <h2 id="cartTitle">Your Cart</h2>
+
+                <p id="cartItemCount">
+                    0 items in your cart
+                </p>
+
+            </div>
+
+            <button class="cart-close" id="closeCart" aria-label="Close shopping cart">
+
+                &times;
+
+            </button>
+
+        </div>
+
+
+        <!-- Dynamic Cart Items -->
+
+        <div class="cart-items" id="cartItems">
+
+            <!-- JavaScript will display cart items -->
+
+        </div>
+
+
+        <!-- Cart Footer -->
+
+        <div class="cart-footer">
+
+            <div class="cart-summary">
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <span id="cartSubtotal">
+                        ₹0.00
+                    </span>
+
+                </div>
+
+                <div class="summary-row">
+
+                    <span>Additional Charges</span>
+
+                    <span>₹0.00</span>
+
+                </div>
+
+                <div class="summary-row cart-total-row">
+
+                    <strong>Total Amount</strong>
+
+                    <strong id="cartTotal">
+                        ₹0.00
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <button class="checkout-btn" id="checkoutBtn">
+
+                Proceed to Checkout &rarr;
+
+            </button>
+
+
+            <button class="clear-cart-btn" id="clearCartBtn">
+
+                Clear Cart
+
+            </button>
+
+
+            <p class="cart-footer-note">
+
+                Smart Dining. Seamless Experience.
+
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
